@@ -125,7 +125,6 @@ class BandWarRoomOrchestrator:
         stage: int,
         simulate_400: bool = False,
     ) -> tuple[str, DealRoomBrief, list[Any]]:
-        # 1. Left Panel: Raw stateless Groq response (no memory)
         raw_messages = [
             {
                 "role": "system",
@@ -142,7 +141,6 @@ class BandWarRoomOrchestrator:
             max_tokens=300,
         )
 
-        # 2. Right Panel: Hindsight 4-way recall + skeptical reflect(skepticism=4)
         deal_count = self.memory.bank_count(DEAL_BANK)
         if stage == 1 or deal_count == 0:
             brief = self._stage_1_empty_brief()
