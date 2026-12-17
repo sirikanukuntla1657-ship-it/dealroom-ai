@@ -1,0 +1,102 @@
+[
+  {
+    "id": "play-01",
+    "account": "FinServe Corp",
+    "outcome": "Closed-Won",
+    "arr": "$140K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["security", "playbook", "ciso"],
+    "context": "FinServe Corp (Closed-Won, $140K ARR) - SOC2 Type II + EU Residency",
+    "content": "FinServe Corp (Closed-Won, $140K ARR): CISO blocked deal over pending SOC2 Type II audit and EU residency. Sales Engineer won the deal by offering a 30-day isolated EU sandbox + formal SOC2 Type II bridge letter signed by our VP Security."
+  },
+  {
+    "id": "play-02",
+    "account": "GlobalPay",
+    "outcome": "Closed-Won",
+    "arr": "$110K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["pricing", "playbook"],
+    "context": "GlobalPay (Closed-Won, $110K ARR) - Finance Discount Defense",
+    "content": "GlobalPay (Closed-Won, $110K ARR): VP Finance demanded 20% off list price; AE held firm on $110K ARR by offering Net-60 payment terms and a phased Q1 onboarding schedule instead of discounting."
+  },
+  {
+    "id": "play-03",
+    "account": "NexaBank",
+    "outcome": "Closed-Lost",
+    "arr": "$95K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["security", "playbook", "ciso"],
+    "context": "NexaBank (Closed-Lost, $95K ARR) - Unverified Compliance Claim",
+    "content": "NexaBank (Closed-Lost, $95K ARR): Lost during InfoSec review because the AE hallucinated a SOC2 Type II completion date without Sales Engineer verification, destroying CISO trust."
+  },
+  {
+    "id": "play-04",
+    "account": "Veridian Capital",
+    "outcome": "Closed-Won",
+    "arr": "$165K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["security", "playbook", "ciso"],
+    "context": "Veridian Capital (Closed-Won, $165K ARR) - Data Residency Architecture",
+    "content": "Veridian Capital (Closed-Won, $165K ARR): London compliance lead required strict EU data isolation. SE provided Frankfurt/Dublin VPC pinning documentation and signed DPA addendum within 24 hours."
+  },
+  {
+    "id": "play-05",
+    "account": "Meridian Health",
+    "outcome": "Closed-Lost",
+    "arr": "$130K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["pricing", "playbook", "blocker"],
+    "context": "Meridian Health (Closed-Lost, $130K ARR) - Late-Stage Procurement Stall",
+    "content": "Meridian Health (Closed-Lost, $130K ARR): AE kept pitching discount concessions when the real blocker was an unresolved MSA liability cap in Legal; deal slipped past Q4."
+  },
+  {
+    "id": "play-06",
+    "account": "Northstar Logistics",
+    "outcome": "Closed-Won",
+    "arr": "$105K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["champion", "playbook", "preference"],
+    "context": "Northstar Logistics (Closed-Won, $105K ARR) - Executive Brief Format",
+    "content": "Northstar Logistics (Closed-Won, $105K ARR): Champion VP Ops forwarded 3-bullet executive briefs directly to the CFO; concise formatting accelerated final sign-off by 11 days."
+  },
+  {
+    "id": "play-07",
+    "account": "Apex Clearing",
+    "outcome": "Closed-Won",
+    "arr": "$150K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["pricing", "playbook"],
+    "context": "Apex Clearing (Closed-Won, $150K ARR) - Competitor Free Pilot Counter",
+    "content": "Apex Clearing (Closed-Won, $150K ARR): Competitor offered a 6-month free pilot; AE reframed around LegacyCRM migration deadline risk and API latency benchmarks to win at full price."
+  },
+  {
+    "id": "play-08",
+    "account": "HarborPay",
+    "outcome": "Closed-Lost",
+    "arr": "$115K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["security", "playbook", "blocker"],
+    "context": "HarborPay (Closed-Lost, $115K ARR) - Missing CISO Early Engagement",
+    "content": "HarborPay (Closed-Lost, $115K ARR): Security review was deferred until week 8; CISO rejected production rollout because no bridge letter or sandbox path was prepared."
+  },
+  {
+    "id": "play-09",
+    "account": "Crestline Financial",
+    "outcome": "Closed-Won",
+    "arr": "$125K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["pricing", "champion", "playbook"],
+    "context": "Crestline Financial (Closed-Won, $125K ARR) - Payback Period Proof",
+    "content": "Crestline Financial (Closed-Won, $125K ARR): VP Finance dropped a 15% discount request after AE proved a 4.2-month payback period using actual AE prep-time savings."
+  },
+  {
+    "id": "play-10",
+    "account": "Cobalt Systems",
+    "outcome": "Closed-Won",
+    "arr": "$180K ARR",
+    "bank_id": "playbook-win-loss",
+    "tags": ["security", "playbook", "ciso"],
+    "context": "Cobalt Systems (Closed-Won, $180K ARR) - Pen-Test + Bridge Letter Bundle",
+    "content": "Cobalt Systems (Closed-Won, $180K ARR): CISO accepted an independent third-party pen-test summary paired with a 60-day SOC2 Type II bridge letter to unblock Q1 production cutover."
+  }
+]

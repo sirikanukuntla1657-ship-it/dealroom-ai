@@ -1,0 +1,182 @@
+[
+  {
+    "touchpoint_number": 1,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-02T10:00:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #1 Discovery Call with Maya (VP Ops)",
+    "tags": ["champion"],
+    "content": "Intro call with Maya Lin (VP Ops at Acme FinTech). They are currently running on LegacyCRM and face a hard migration deadline in Q1."
+  },
+  {
+    "touchpoint_number": 2,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-04T14:15:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #2 Budget Confirmation Email",
+    "tags": ["pricing", "champion"],
+    "content": "Maya confirmed that a $120K annual budget ($120K ARR) is pre-approved for Q1 deployment if we hit their LegacyCRM cutover timeline."
+  },
+  {
+    "touchpoint_number": 3,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-06T09:30:00Z",
+    "channel": "Slack",
+    "context": "Touchpoint #3 Communication Preference Note",
+    "tags": ["preference", "champion"],
+    "content": "Maya explicitly stated she hates long wall-of-text emails and prefers concise 3-bullet Slack-style summaries before every meeting."
+  },
+  {
+    "touchpoint_number": 4,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-10T16:00:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #4 Technical Discovery Call",
+    "tags": ["champion"],
+    "content": "Technical discovery with Maya's RevOps engineering team; they require bi-directional API sync with their internal billing ledger."
+  },
+  {
+    "touchpoint_number": 5,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-13T11:45:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #5 Champion Alignment Email",
+    "tags": ["champion", "preference"],
+    "content": "Maya confirmed she is acting as our internal champion for Acme FinTech and will introduce VP Finance next week to begin commercial review."
+  },
+  {
+    "touchpoint_number": 6,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-18T15:00:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #6 Commercial Call with VP Finance Raj",
+    "tags": ["pricing", "blocker"],
+    "content": "Raj Patel (VP Finance) joined the call and demanded a 20% discount off the $120K ARR list price in order to sign in Q1."
+  },
+  {
+    "touchpoint_number": 7,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-20T13:20:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #7 Competitor Pressure Email",
+    "tags": ["pricing", "blocker"],
+    "content": "Maya forwarded a note that competitor SalesFlow offered Acme FinTech a 6-month free pilot to undercut our Q1 pricing."
+  },
+  {
+    "touchpoint_number": 8,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-24T17:00:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #8 ROI Walkthrough Call",
+    "tags": ["pricing"],
+    "content": "AE presented the custom ROI calculator to Raj and Maya, demonstrating how pre-call prep drops from 45 minutes to 8 seconds per AE."
+  },
+  {
+    "touchpoint_number": 9,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-26T10:10:00Z",
+    "channel": "Note",
+    "context": "Touchpoint #9 Champion Backchannel Note",
+    "tags": ["champion", "pricing"],
+    "content": "Maya warned on a quick backchannel that Raj is tough on software margins, but he primarily cares about a sub-6-month payback period."
+  },
+  {
+    "touchpoint_number": 10,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-11-28T14:40:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #10 ROI Breakdown Request",
+    "tags": ["pricing"],
+    "content": "Raj requested a detailed Year-1 vs. Year-2 ROI and AE productivity breakdown before signing off on the $120K ARR commercial terms."
+  },
+  {
+    "touchpoint_number": 11,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-01T15:30:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #11 Procurement MSA Redline Call",
+    "tags": ["pricing"],
+    "content": "Acme Procurement reviewed redlines on the standard Master Services Agreement; indemnity and Net-30 payment language were aligned."
+  },
+  {
+    "touchpoint_number": 12,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-03T12:00:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #12 Finance ROI Sign-Off Email",
+    "tags": ["pricing"],
+    "content": "Raj acknowledged the Year-1 vs. Year-2 ROI model looks solid and asked Maya to schedule the mandatory InfoSec review."
+  },
+  {
+    "touchpoint_number": 13,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-05T09:15:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #13 InfoSec Kickoff with CISO Elena",
+    "tags": ["security", "ciso"],
+    "content": "Security questionnaire (SIG Lite) sent to CISO Elena Vance for Acme FinTech's mandatory vendor risk assessment."
+  },
+  {
+    "touchpoint_number": 14,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-06T16:45:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #14 EU Data Residency Inquiry",
+    "tags": ["security", "ciso"],
+    "content": "CISO Elena asked specifically about EU data residency guarantees for Acme FinTech's London trading desk."
+  },
+  {
+    "touchpoint_number": 15,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-08T11:20:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #15 Champion Pricing Update Call",
+    "tags": ["champion", "pricing"],
+    "content": "Maya confirmed that Finance (Raj) is now comfortable with the full $120K ARR pricing following the ROI payback analysis."
+  },
+  {
+    "touchpoint_number": 16,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-09T14:05:00Z",
+    "channel": "Note",
+    "context": "Touchpoint #16 Competitor Latency Test Note",
+    "tags": ["champion"],
+    "content": "Competitor SalesFlow failed Acme FinTech's API latency benchmark during technical evaluation and is effectively out of the running."
+  },
+  {
+    "touchpoint_number": 17,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-10T15:30:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #17 CISO Security Review Email",
+    "tags": ["security", "blocker", "ciso"],
+    "content": "VP Finance Raj dropped the 20% discount demand after the ROI breakdown, but CISO Elena blocked sign-off pending SOC2 Type II + EU residency."
+  },
+  {
+    "touchpoint_number": 18,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-12T17:10:00Z",
+    "channel": "Call",
+    "context": "Touchpoint #18 CISO Blocker Escalation Call",
+    "tags": ["security", "blocker", "ciso"],
+    "content": "Elena stated clearly she cannot approve production customer data ingestion without a completed SOC2 Type II report or a formal VP-signed bridge letter."
+  },
+  {
+    "touchpoint_number": 19,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-15T18:00:00Z",
+    "channel": "Email",
+    "context": "Touchpoint #19 Urgent Q1 Go-Live Risk Email",
+    "tags": ["champion", "blocker", "ciso"],
+    "content": "Maya warned that Acme's Q1 LegacyCRM cutover is at risk unless Elena's SOC2 Type II and EU residency blocker is resolved on tomorrow's closing call."
+  },
+  {
+    "touchpoint_number": 20,
+    "bank_id": "deal-acme-fintech",
+    "timestamp": "2026-12-17T01:25:00Z",
+    "channel": "Note",
+    "context": "Touchpoint #20 Pre-Call War Room Trigger",
+    "tags": ["ciso", "blocker", "champion"],
+    "content": "Closing call scheduled in 5 minutes with Maya (VP Ops), Raj (VP Finance), and Elena (CISO) to finalize the $120K ARR Q1 contract."
+  }
+]
